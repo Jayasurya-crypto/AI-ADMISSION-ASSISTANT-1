@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Admission Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static', path='style.css') }}">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">🎓 AdmitAI</div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#chatbot">AI Assistant</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+
+            <a href="#chatbot" class="nav-btn">Get Started</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="tag">AI POWERED ADMISSION GUIDANCE</span>
+
+            <h1>Your Future Starts With
+                <span>AdmitAI</span>
+            </h1>
+
+            <p>
+                Explore colleges, discover courses, check eligibility
+                and get personalized admission guidance with AI.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#chatbot" class="primary-btn">Ask AI Assistant</a>
+                <a href="#features" class="secondary-btn">Explore Features</a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <div class="image-card">
+                <div class="cap">🎓</div>
+                <h2>Shape Your Future</h2>
+                <p>Your smart admission companion</p>
+                <div class="stats">
+                    <div>
+                        <h3>AI</h3>
+                        <p>Powered</p>
+                    </div>
+                    <div>
+                        <h3>24/7</h3>
+                        <p>Assistance</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="section-heading">
+            <span>OUR SERVICES</span>
+            <h2>Everything You Need for Admission</h2>
+            <p>Smart tools to make your admission journey easier.</p>
+        </div>
+
+        <div class="feature-container">
+
+            <div class="feature-card">
+                <div class="feature-icon">🤖</div>
+                <h3>AI Chatbot</h3>
+                <p>Get instant answers to your admission-related questions.</p>
+                <a href="#chatbot">Explore →</a>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🏫</div>
+                <h3>College Finder</h3>
+                <p>Discover colleges and courses based on your preferences.</p>
+                <a href="#chatbot">Explore →</a>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">📋</div>
+                <h3>Eligibility Checker</h3>
+                <p>Understand admission eligibility based on your academic details.</p>
+                <a href="#chatbot">Explore →</a>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">💰</div>
+                <h3>Scholarship Finder</h3>
+                <p>Explore scholarship opportunities and financial assistance.</p>
+                <a href="#chatbot">Explore →</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- AI Assistant Section -->
+    <section class="chat-section" id="chatbot">
+        <div class="chat-content">
+            <span class="tag">YOUR PERSONAL ADMISSION GUIDE</span>
+            <h2>Have Questions About Admissions?</h2>
+            <p>
+                Our AI assistant helps you understand college admissions,
+                eligibility, courses, fees and scholarships.
+            </p>
+            <div class="chat-box">
+                <div class="chat-header">
+                    🤖 AdmitAI Assistant
+                    <span>● Online</span>
+                </div>
+
+                <div class="chat-messages" id="chatMessages">
+                    <div class="bot-message">
+                        Hello! 👋 Welcome to AdmitAI.
+                        How can I help you with your college admission?
+                    </div>
+                </div>
+
+                <div class="chat-input">
+                    <input type="text" id="userInput"
+                        placeholder="Ask your admission question...">
+                    <button id="sendBtn">Send ➤</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <span>ABOUT OUR PROJECT</span>
+        <h2>Making College Admissions Smarter</h2>
+        <p>
+            AI Admission Assistant is an intelligent platform designed
+            to simplify the college admission process through artificial
+            intelligence. It provides students with personalized guidance
+            and admission-related information in one place.
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h3>🎓 AdmitAI</h3>
+        <p>Your Smart Companion for College Admissions.</p>
+        <p>© 2026 AI Admission Assistant. All Rights Reserved.</p>
+    </footer>
+
+    <script src="{{ url_for('static', path='script.js') }}"></script>
+
+</body>
+</html>
